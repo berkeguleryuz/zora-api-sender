@@ -1,0 +1,23 @@
+{
+  "name": "zora",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --watch . --exec \"node --experimental-json-modules index.js\"",
+    "start": "node --experimental-json-modules index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@zoralabs/coins-sdk": "^0.3.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ether": "^0.0.9",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "viem": "^2.38.6"
+  }
+}
